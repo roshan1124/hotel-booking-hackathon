@@ -1,4 +1,4 @@
-package com.Hotel.booking_system.auth.security;
+package com.HotelBookingSystem.auth.security;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;

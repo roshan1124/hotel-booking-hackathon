@@ -1,4 +1,4 @@
-package com.Hotel.booking_system.auth.security;
+package com.HotelBookingSystem.auth.security;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;

@@ -1,6 +1,6 @@
-package com.Hotel.booking_system.auth.Repository;
+package com.HotelBookingSystem.auth.Repository;
 
-import com.Hotel.booking_system.auth.Entity.UserEntity;
+import com.HotelBookingSystem.auth.Entity.UserEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

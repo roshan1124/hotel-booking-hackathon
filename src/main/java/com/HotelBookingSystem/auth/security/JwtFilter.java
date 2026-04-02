@@ -1,6 +1,6 @@
-package com.Hotel.booking_system.auth.security;
+package com.HotelBookingSystem.auth.security;
 
-import com.Hotel.booking_system.auth.Service.AuthService;
+import com.HotelBookingSystem.auth.Service.AuthService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

@@ -1,4 +1,4 @@
-package com.Hotel.booking_system.auth.dto;
+package com.HotelBookingSystem.auth.dto;
 
 public class AuthResponse {
     private int id;

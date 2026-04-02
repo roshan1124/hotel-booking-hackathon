@@ -1,4 +1,4 @@
-package com.Hotel.booking_system.auth;
+package com.HotelBookingSystem;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

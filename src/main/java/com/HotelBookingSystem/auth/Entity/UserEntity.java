@@ -1,4 +1,4 @@
-package com.Hotel.booking_system.auth.Entity;
+package com.HotelBookingSystem.auth.Entity;
 
 import jakarta.persistence.*;
 

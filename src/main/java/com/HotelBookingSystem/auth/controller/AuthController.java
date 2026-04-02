@@ -1,9 +1,9 @@
-package com.Hotel.booking_system.auth.controller;
+package com.HotelBookingSystem.auth.controller;
 
-import com.Hotel.booking_system.auth.Service.AuthService;
-import com.Hotel.booking_system.auth.dto.AuthResponse;
-import com.Hotel.booking_system.auth.dto.LoginRequest;
-import com.Hotel.booking_system.auth.dto.RegisterRequest;
+import com.HotelBookingSystem.auth.Service.AuthService;
+import com.HotelBookingSystem.auth.dto.AuthResponse;
+import com.HotelBookingSystem.auth.dto.LoginRequest;
+import com.HotelBookingSystem.auth.dto.RegisterRequest;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;

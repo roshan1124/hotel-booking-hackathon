@@ -1,11 +1,11 @@
-package com.Hotel.booking_system.auth.Service;
+package com.HotelBookingSystem.auth.Service;
 
-import com.Hotel.booking_system.auth.Entity.UserEntity;
-import com.Hotel.booking_system.auth.Repository.UserRepository;
-import com.Hotel.booking_system.auth.dto.RegisterRequest;
-import com.Hotel.booking_system.auth.dto.LoginRequest;
-import com.Hotel.booking_system.auth.dto.AuthResponse;
-import com.Hotel.booking_system.auth.security.JwtUtil;
+import com.HotelBookingSystem.auth.Entity.UserEntity;
+import com.HotelBookingSystem.auth.Repository.UserRepository;
+import com.HotelBookingSystem.auth.dto.RegisterRequest;
+import com.HotelBookingSystem.auth.dto.LoginRequest;
+import com.HotelBookingSystem.auth.dto.AuthResponse;
+import com.HotelBookingSystem.auth.security.JwtUtil;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.security.core.userdetails.UserDetails;

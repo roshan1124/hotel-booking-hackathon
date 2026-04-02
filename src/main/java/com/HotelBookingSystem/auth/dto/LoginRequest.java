@@ -1,17 +1,15 @@
-package com.Hotel.booking_system.auth.dto;
+package com.HotelBookingSystem.auth.dto;
 
-public class RegisterRequest {
+public class LoginRequest {
     private String email;
     private String password;
-    private String fullName;
 
-    public RegisterRequest() {
+    public LoginRequest() {
     }
 
-    public RegisterRequest(String email, String password, String fullName) {
+    public LoginRequest(String email, String password) {
         this.email = email;
         this.password = password;
-        this.fullName = fullName;
     }
 
     public String getEmail() {
@@ -28,13 +26,5 @@ public class RegisterRequest {
 
     public void setPassword(String password) {
         this.password = password;
-    }
-
-    public String getFullName() {
-        return fullName;
-    }
-
-    public void setFullName(String fullName) {
-        this.fullName = fullName;
     }
 }
