@@ -1,0 +1,31 @@
+package com.Hotel.booking_system.auth.controller;
+
+import com.Hotel.booking_system.auth.Service.AuthService;
+import com.Hotel.booking_system.auth.dto.AuthResponse;
+import com.Hotel.booking_system.auth.dto.LoginRequest;
+import com.Hotel.booking_system.auth.dto.RegisterRequest;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/api/auth")
+public class AuthController {
+    private AuthService authService;
+
+    public AuthController(AuthService authService){
+        this.authService=authService;
+    }
+
+    @PostMapping("/register")
+    public AuthResponse register(@RequestBody RegisterRequest request) {
+        return authService.register(request);
+    }
+
+    @PostMapping("/login")
+    public AuthResponse login(@RequestBody LoginRequest request) {
+        return authService.login(request);
+    }
+
+}
